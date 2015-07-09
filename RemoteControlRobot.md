@@ -1,6 +1,6 @@
 RemoteRobotControl:
 
-1. Objective: Using iphone app to remote control the movement of the robot, and getting the live video from the camera on board.
+Objective: Using iphone app to remote control the movement of the robot, and getting the live video from the camera on board.
 
 Things have been done: 
 1. raspberry pi and camera module has been set up.
