@@ -1,3 +1,5 @@
+MakeChoice:
+
 1.Objective: let people help you make a decision by voting (simply pick one of the pictures).
 
 2.Audience: all the people. 
